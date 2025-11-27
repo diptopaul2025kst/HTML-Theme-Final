@@ -1,0 +1,183 @@
+body {
+    font-size: 16px;
+    line-height: 1.4;
+    color: #717171;
+    ;
+    background: #fff;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #000;
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* Button Style */
+.sp-button {
+    background: #4CAF4F;
+    padding: 13px 25px;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #fff;
+    border-radius: 5px;
+    -webkit-transition-duration: 0.4s;
+    /* Safari */
+    transition-duration: 0.4s;
+    font-weight: bold;
+}
+
+.sp-button:hover {
+    background: #349837;
+}
+
+.text-green2 {
+    color: #4CAF4F;
+}
+
+.content {
+    padding: 60px 0;
+}
+
+.bg-gray {
+    background: #F5F7FA;
+}
+
+
+.heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.heading h2 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+/* Header Style */
+#header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    box-shadow: 3px 3px 3px #ddd;
+}
+
+#navbar .navbar-nav li a {
+    padding: 5px 15px;
+}
+
+/* Hero Style */
+#hero {
+    background: #F5F7FA;
+    padding: 100px 0;
+}
+
+.hero-text h2 {
+    font-size: 52px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.hero-text h2 span {
+    color: #4CAF4F;
+}
+
+.hero-text p {
+    color: #717171;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero-img {
+    text-align: right;
+}
+
+.hero-img img {
+    display: inline-block;
+}
+
+/* Client Style */
+.client-item {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.client-item img {
+    display: inline-block;
+}
+
+
+/* Feature Style */
+.feature-item {
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 7px 3px 7px 0 #ccc;
+    margin-bottom: 20px;
+}
+
+.feature-item img {
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.feature-item h2 {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.count-text {
+    margin-bottom: 20px;
+}
+
+.count-text h2,
+.about-text h2 {
+    margin-bottom: 20px;
+}
+
+
+/* About Style */
+.about-text p {
+    margin-bottom: 40px;
+}
+
+.count-item {
+    margin-bottom: 20px;
+    display: table;
+}
+
+.count-item img {
+    float: left;
+    max-width: 50px;
+    margin-right: 10px;
+}
+
+.count-item h3 {
+    float: left;
+    font-size: 24px;
+}
+
+.count-item h3 span {
+    display: block;
+    font-weight: normal;
+    font-size: 16px;
+    color: #717171;
+}
+
+/* Footer Style */
+#footer {
+    padding: 20px 0;
+    text-align: center;
+}
